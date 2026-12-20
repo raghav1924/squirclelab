@@ -12,3 +12,7 @@ Thank you for contributing to **SquircleLab**!
    npm run build
    backend/.venv/bin/python -m unittest backend/test_api.py
    ```
+
+## Geometry Checklist
+
+- Verify `@supports not (corner-shape: ...)` emits valid closed SVG `clip-path: path(...)` fallbacks.
